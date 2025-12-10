@@ -1,0 +1,216 @@
+/* -------------------- GENERAL -------------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+
+/* -------------------- HEADER -------------------- */
+
+.header-badge {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15%;
+    flex-wrap: wrap;
+    font-size: 16px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 10px 0;
+}
+
+.menu li {
+    list-style: none;
+    background-color: #1b32b6;
+    padding: 7px 10px;
+    border-radius: 4px;
+}
+
+.menu li a {
+    color: white;
+    text-decoration: none;
+}
+
+
+/* -------------------- STICKY NAV -------------------- */
+
+.stick {
+    position: sticky;
+    top: 0;
+    background-color: midnightblue;
+    z-index: 100;
+    padding: 10px 0;
+}
+
+.stick ul {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+}
+
+.stick ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 5px 10px;
+}
+
+
+/* -------------------- CAROUSEL -------------------- */
+
+.carousel-inner img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+
+/* -------------------- BOXES -------------------- */
+
+.box {
+    border: 1px solid #ccc;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+    width: 100%;
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.box-header {
+    background-color: #0d6efd;
+    color: white;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.box-content {
+    padding: 10px;
+    overflow-y: auto;
+}
+
+
+/* -------------------- CARDS -------------------- */
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    flex: 1 1 250px;
+    max-width: 300px;
+}
+
+
+/* -------------------- PART / ABOUT -------------------- */
+
+.part {
+    background-color: #004080;
+    color: white;
+    padding: 20px;
+}
+
+.page-item1 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+
+/* -------------------- FOOTER -------------------- */
+
+footer {
+    background-color: #003366;
+    color: white;
+    padding: 40px 20px;
+}
+
+.footer-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+
+/* -------------------- MEDIA QUERIES -------------------- */
+
+
+/* Small Devices <576px */
+
+@media (max-width: 575px) {
+    .header-badge {
+        flex-direction: column;
+        font-size: 12px;
+    }
+    .menu {
+        flex-direction: column;
+    }
+    .stick ul {
+        flex-direction: column;
+    }
+    .stick ul li a {
+        font-size: 16px;
+    }
+    .page-item1 {
+        flex-direction: column;
+    }
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+
+/* Medium Devices 576px - 992px */
+
+@media (min-width: 576px) and (max-width: 992px) {
+    .header-badge {
+        flex-direction: column;
+        font-size: 14px;
+    }
+    .stick ul li a {
+        font-size: 18px;
+    }
+    .page-item1 {
+        flex-wrap: wrap;
+    }
+}
+
+
+/* Large Devices >992px */
+
+@media (min-width: 993px) {
+    .header-badge {
+        flex-direction: row;
+        font-size: 16px;
+    }
+    .stick ul li a {
+        font-size: 20px;
+    }
+}

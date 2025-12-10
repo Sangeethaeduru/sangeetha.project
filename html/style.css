@@ -1,0 +1,333 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    
+    .menu li {
+        list-style-type: none;
+        background-color: #1b32b6;
+        opacity: 90%;
+        padding: 10px;
+        padding-left: 5px;
+        font-size: 17px;
+    }
+    
+    .menu li a {
+        text-decoration: none;
+        color: white;
+        padding: 5px;
+    }
+    
+    .header-badge {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 13%;
+    }
+    
+    .stick {
+        z-index: 1;
+        position: sticky;
+        top: 0;
+        background-color: midnightblue;
+        height: 8vh;
+    }
+    
+    .stick ul li {
+        list-style-type: none;
+        align-items: center;
+    }
+    
+    .stick ul li a {
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+    }
+    
+    .carousel-indicators [data-bs-target] {
+        width: 10vw;
+        height: 20vh;
+        border-radius: 80%;
+        background-color: #ccc;
+        /* empty dot color */
+    }
+    
+    .carousel-indicators .active {
+        background-color: #000;
+        /* filled dot color */
+    }
+    
+    .carousel-inner img {
+        height: 60vh;
+        /* set the height you want */
+        object-fit: cover;
+        /* prevents stretching, crops nicely */
+    }
+    /* program offered */
+    
+    .border {
+        margin: 1rem;
+    }
+    
+    .border:hover {
+        border-radius: 30px;
+        /* background-color: orange;
+        color: white; */
+    }
+    
+    .part {
+        background-color: #004080;
+        color: white;
+        position: relative;
+        width: 64%;
+    }
+    
+    .page-items {
+        float: right;
+        height: 65vh;
+        width: 65vw;
+    }
+    
+    .page-item1 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: absolute;
+        top: 300px;
+        bottom: 0;
+    }
+    
+    .icon {
+        font-size: 2rem;
+    }
+    
+    .bottom-section {
+        background-color: #0d195f;
+        height: 50vh;
+        padding: 3rem;
+    }
+    
+    .card-container {
+        display: flex;
+        gap: 20px;
+        padding: 3rem;
+        justify-content: space-between;
+    }
+    
+    .card p a {
+        text-decoration: none;
+    }
+    
+    .card {
+        width: 300px;
+        /* Set exact width */
+        height: 150px;
+        /* Set exact height */
+        background: #fff;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    
+    .nav li {
+        font-size: 20px;
+    }
+    
+    .part-body {
+        position: relative;
+        top: 0;
+    }
+    /* background-color: #153555;
+        opacity: 0.7; */
+    /* 0.1 = light dim, 0.7 = dark dim */
+    
+    .part-head {
+        position: absolute;
+        top: 230px;
+        left: 0%;
+    }
+    /* background-image: url(/assets/img/campus.jpg);
+        height: 50vh; */
+    /* .part-text {
+        background-color: #004080;
+        opacity: 0.7;
+        display: block;
+        justify-content: center;
+        align-items: center;
+        color: white;
+    }  */
+    
+    button h6 a {
+        text-decoration: none;
+        color: white;
+    }
+    
+    .footer-row {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+    /* Dropdown menu */
+    
+    .dropdown-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 230px;
+        /* same width as screenshot */
+        padding: 0;
+        margin: 0;
+        list-style: none;
+        box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.3);
+    }
+    /* Show on hover */
+    
+    .dropdown:hover .dropdown-menu {
+        display: block;
+    }
+    
+    .dropdown-menu li a {
+        background-color: #082d53;
+        color: white;
+        text-decoration: none;
+        display: block;
+        padding: 15px 20px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        color: white;
+        font-size: 14px;
+    }
+    
+    .body-img {
+        background-image: url(/assets/img/download.webp);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    /* ------------------------------------------------------------- */
+    /*  RESPONSIVE DESIGN FOR ALL SCREENS – MOBILE, TAB, LAPTOP     */
+    /* ------------------------------------------------------------- */
+    /* ----------  LARGE SCREEN FIXES (max-width: 1200px) ---------- */
+    
+    @media (max-width: 1200px) {
+        .container-fluid {
+            flex-wrap: wrap;
+            text-align: center;
+        }
+        .page-items {
+            width: 100%;
+        }
+        .card-container {
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+    }
+    /* ----------  TABLET RESPONSIVE (max-width: 992px) ---------- */
+    
+    @media (max-width: 992px) {
+        /* Stick menu */
+        .stick ul {
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .stick ul li a {
+            font-size: 16px;
+        }
+        /* Dashboard + Results */
+        .d-flex.justify-content-between {
+            flex-direction: column;
+            align-items: center;
+        }
+        .box {
+            width: 100%;
+            height: 250px;
+        }
+        /* Programs cards */
+        .card1 {
+            min-width: 260px;
+        }
+        /* Middle content (SOET section) */
+        .container-fluid.d-flex.justify-content-between {
+            flex-direction: column;
+            text-align: center;
+        }
+        .part {
+            width: 100%;
+            padding: 20px;
+        }
+        .page-item1 {
+            position: static;
+            flex-direction: column;
+        }
+    }
+    /* ----------  MOBILE RESPONSIVE (max-width: 768px) ---------- */
+    
+    @media (max-width: 768px) {
+        .menu {
+            flex-wrap: wrap;
+        }
+        .menu li {
+            font-size: 14px;
+            padding: 8px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        /* Vice-chancellor image */
+        .container-fluid img {
+            max-height: 200px !important;
+        }
+        /* Carousel images */
+        .carousel-inner img {
+            height: 35vh !important;
+        }
+        /* Programs Offered cards */
+        .carousel-track1 {
+            flex-direction: column;
+            align-items: center;
+        }
+        .card1 {
+            width: 90%;
+            min-width: auto;
+        }
+        /* Footer */
+        footer .container-fluid {
+            flex-direction: column;
+            text-align: center;
+        }
+    }
+    /* ----------  SMALL MOBILE DEVICES (max-width: 576px) ---------- */
+    
+    @media (max-width: 576px) {
+        h2,
+        h3,
+        h4 {
+            font-size: 18px;
+        }
+        .stick {
+            height: auto;
+        }
+        .stick ul {
+            flex-direction: column;
+            padding-bottom: 10px;
+        }
+        .stick ul li a {
+            font-size: 14px;
+        }
+        .card {
+            width: 100%;
+        }
+        .bottom-section {
+            height: auto;
+        }
+        .carousel-container {
+            flex-direction: column;
+        }
+        .item {
+            min-width: 250px;
+        }
+    }

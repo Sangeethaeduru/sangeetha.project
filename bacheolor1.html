@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bachelor1</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <script src="https://kit.fontawesome.com/dcbe370077.js" crossorigin="anonymous"></script>
+
+    <style>
+        .scroll-box {
+            height: 250px;
+            overflow: hidden;
+        }
+        
+        .scroll-box ul {
+            animation: scrollUp 15s linear infinite;
+        }
+        
+        @keyframes scrollUp {
+            0% {
+                transform: translateY(100%);
+            }
+            100% {
+                transform: translateY(-100%);
+            }
+        }
+        
+        .program-card img {
+            height: 220px;
+            object-fit: cover;
+        }
+        
+        footer {
+            background-color: #002147;
+            color: white;
+        }
+        
+        .footer-title {
+            border-bottom: 2px solid #446b9d;
+            width: fit-content;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ======================================================
+     HEADER BLOCK
+====================================================== -->
+    <div class="container py-4 text-center">
+        <div class="row align-items-center">
+
+            <div class="col-md-3">
+                <img src="/assets/img/clg logo.jpg" class="img-fluid" style="max-height: 160px;">
+            </div>
+
+            <div class="col-md-6">
+                <h5>శ్రీ పద్మావతి మహిళా విశ్వవిద్యాలయం</h5>
+                <h2 class="fw-bold">School of Engineering and Technology</h2>
+                <h4>Sri Padmavathi Mahila Visvavidyalayam (Women’s University)</h4>
+                <p class="mb-0">Tirupati</p>
+            </div>
+
+            <div class="col-md-3">
+                <img src="/assets/img/logo.jpg" class="img-fluid" style="max-height: 130px;">
+            </div>
+        </div>
+    </div>
+
+    <div class="text-center bg-primary text-white py-2">
+        Accredited with A+ Grade by NAAC | State University
+    </div>
+
+    <!-- ======================================================
+     RESPONSIVE NAVBAR
+====================================================== -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">SPMVV</a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+
+                <ul class="navbar-nav mx-auto">
+
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">About</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item">SEOT</a></li>
+                            <li><a class="dropdown-item">Vision & Mission</a></li>
+                            <li><a class="dropdown-item">Director</a></li>
+                            <li><a class="dropdown-item">AICTE</a></li>
+                            <li><a class="dropdown-item">Infrastructure</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link">Admissions</a></li>
+                    <li class="nav-item"><a class="nav-link">Academics</a></li>
+                    <li class="nav-item"><a class="nav-link">Departments</a></li>
+                    <li class="nav-item"><a class="nav-link">Activities</a></li>
+                    <li class="nav-item"><a class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link">Contact</a></li>
+
+                </ul>
+
+                <button class="btn btn-outline-light"><i class="fa fa-search"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ======================================================
+     CAROUSEL
+====================================================== -->
+    <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <img src="/assets/img/img.jpg" class="d-block w-100" style="height: 60vh; object-fit: cover;">
+            </div>
+            <div class="carousel-item">
+                <img src="/assets/img/img1.jpg" class="d-block w-100" style="height: 60vh; object-fit: cover;">
+            </div>
+            <div class="carousel-item">
+                <img src="/assets/img/img2.jpg" class="d-block w-100" style="height: 60vh; object-fit: cover;">
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev" data-bs-target="#mainCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+        <button class="carousel-control-next" data-bs-target="#mainCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+    </div>
+
+    <!-- ======================================================
+     DASHBOARD + RESULTS
+====================================================== -->
+    <div class="container py-5">
+
+        <div class="row g-4">
+
+            <div class="col-lg-3 text-center">
+                <img src="/assets/img/vice uma.jpg" class="img-fluid rounded shadow">
+                <h5 class="mt-2">Prof. V. Uma</h5>
+                <p class="text-muted">Vice Chancellor</p>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="card shadow">
+                    <div class="card-header bg-primary text-white">Dashboard</div>
+                    <div class="card-body scroll-box">
+                        <ul>
+                            <li>Workshop on Skill Development</li>
+                            <li>SPMVV Newsletter</li>
+                            <li>GAMANAM Journal</li>
+                            <li>Events Calendar</li>
+                            <li>Notifications</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="card shadow">
+                    <div class="card-header bg-primary text-white">Results</div>
+                    <div class="card-body scroll-box">
+                        <ul>
+                            <li>M.Tech 2025 (CSE)</li>
+                            <li>M.Tech 2025 (EEE)</li>
+                            <li>B.Tech 2024 Results</li>
+                            <li>Revaluation Results</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ======================================================
+     PROGRAMS OFFERED
+====================================================== -->
+    <div class="container text-center py-5">
+
+        <h3 class="fw-bold mb-4">Programs Offered</h3>
+
+        <div class="row g-4">
+
+            <div class="col-md-3">
+                <div class="card program-card shadow">
+                    <img src="/assets/img/cse-nimg.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>CSE</h5>
+                        <a class="btn btn-outline-primary mt-2">More Details →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card program-card shadow">
+                    <img src="/assets/img/ece-nimg.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>ECE</h5>
+                        <a class="btn btn-outline-primary mt-2">More Details →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card program-card shadow">
+                    <img src="/assets/img/eee-nimg.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>EEE</h5>
+                        <a class="btn btn-outline-primary mt-2">More Details →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card program-card shadow">
+                    <img src="/assets/img/mech-nimg.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Mechanical</h5>
+                        <a class="btn btn-outline-primary mt-2">More Details →</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ======================================================
+     FOOTER
+====================================================== -->
+    <footer class="py-5">
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <h5 class="footer-title">About SEOT</h5>
+                    <p>
+                        The School of Engineering & Technology empowers young women through high-quality technical education.
+                    </p>
+                </div>
+
+                <div class="col-md-4">
+                    <h5 class="footer-title">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li>Academic Calendar</li>
+                        <li>Library</li>
+                        <li>Hostels</li>
+                        <li>Anti-Ragging</li>
+                        <li>Online Payments</li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h5 class="footer-title">Contact</h5>
+                    <p>Padmavati Nagar, Tirupati</p>
+                    <p>Phone: 0877-2284588</p>
+                </div>
+            </div>
+
+            <div class="text-center mt-4 border-top pt-3">
+                © 2025 SPMVV – All Rights Reserved
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

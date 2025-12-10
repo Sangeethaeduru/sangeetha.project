@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Bachelor</title>
+</head>
+<style>
+    .carousel-wrapper {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+    
+    .carousel1 {
+        width: 1100px;
+        /* adjust based on screen */
+        overflow: hidden;
+    }
+    
+    .carousel-track1 {
+        display: flex;
+        gap: 20px;
+        transition: transform 0.5s ease-in-out;
+    }
+    
+    .card1 {
+        min-width: 350px;
+        /* 3 items = 350 * 3 = 1050px */
+        background: white;
+        text-align: center;
+        border-radius: 6px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+        padding-bottom: 20px;
+    }
+    
+    .card1 img {
+        width: 100%;
+        height: 240px;
+        object-fit: cover;
+        border-radius: 6px 6px 0 0;
+    }
+    
+    .card1 h3 {
+        background: #013a63;
+        color: white;
+        padding: 12px;
+        margin: 0;
+        font-size: 18px;
+    }
+    
+    .details-btn {
+        display: inline-block;
+        margin-top: 15px;
+        font-weight: bold;
+        color: #013a63;
+        cursor: pointer;
+    }
+    
+    .heading-tab {
+        background: #0d3c66;
+        color: #fff;
+        display: inline-block;
+        padding: 6px 16px;
+        border-radius: 3px 3px 0 0;
+        position: relative;
+        top: 12px;
+        font-weight: 600;
+    }
+    
+    .dept-card {
+        background: #ffffff;
+        border-radius: 10px;
+        padding: 25px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+        transition: 0.3s;
+    }
+    
+    .dept-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+    }
+    
+    .dept-title {
+        font-size: 1.25rem;
+        font-weight: 600;
+        margin-bottom: 15px;
+        color: #1a2b3c;
+    }
+    
+    .dept-link {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 8px;
+        color: #000;
+        font-weight: 500;
+        text-decoration: none;
+    }
+    
+    .dept-link i {
+        color: #0d6efd;
+    }
+    
+    .stick {
+        z-index: 1;
+        position: sticky;
+        top: 0;
+        background-color: midnightblue;
+        height: 8vh;
+    }
+    
+    .stick ul li {
+        list-style-type: none;
+        align-items: center;
+    }
+    
+    .stick ul li a {
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+    }
+    /* Extra small custom fixes only */
+    
+    .auto-scroll {
+        height: 280px;
+        overflow: hidden;
+    }
+    
+    .auto-scroll ul {
+        animation: scrollUp 15s linear infinite;
+    }
+    
+    @keyframes scrollUp {
+        0% {
+            transform: translateY(50%);
+        }
+        100% {
+            transform: translateY(-50%);
+        }
+    }
+    
+    .program-card img {
+        height: 220px;
+        object-fit: cover;
+        border-radius: 6px;
+    }
+</style>
+
+<body>
+
+
+
+    <div class="stick">
+        <ul class="d-flex justify-content-around pt-3 ">
+            <li><a href="index.html ">Home</a></li>
+            <li class="dropdown ">
+
+                <a href="#">About</a>
+
+                <ul class="dropdown-menu ">
+                    <li><a class="dropdown-item " href="/menu2/about.html ">SEOT</a></li>
+                    <li><a class="dropdown-item " href="/menu3/vision&mission.html ">VISION AND MISSION</a></li>
+                    <li><a class="dropdown-item " href="/menu3/objectives.html ">OBJECTIVES</a></li>
+                    <li><a class="dropdown-item " href="/menu2/director.html ">DIRECTOR</a></li>
+                    <li><a class="dropdown-item " href="/menu2/AICTE.html ">AICTE</a></li>
+                    <li><a class="dropdown-item " href="/menu3/infrastructure.html ">INFRASTRUCTURE</a></li>
+                </ul>
+            </li>
+            <li><a href="/menu2/Admissions.html ">Admissions</a></li>
+            <li><a href="/menu2/Academics.html ">Academics</a></li>
+            <li><a href="/menu2/Departments.html ">Departments</a></li>
+            <li><a href="/menu2/Activities&achieve.html ">Activities & Achievements</a></li>
+            <li class="dropdown ">
+                <a href="Gallery.html ">Gallery</a>
+                <ul class="dropdown-menu ">
+                    <li><a class="dropdown-item " href=" ">CAMPUS</a></li>
+                    <li><a class="dropdown-item " href=" ">EVENTS</a></li>
+                </ul>
+            </li>
+            <li><a href="/menu2/Contact us.html ">Contact Us</a></li>
+            <li><a href=" "><i class="fa-solid fa-magnifying-glass "></i></a></li>
+        </ul>
+    </div>
+
+
+    <div class="carousel-wrapper">
+
+        <div class="carousel">
+            <div class="carousel-track">
+
+                <div class="card">
+                    <img src="/assets/img/cse-nimg.jpg" alt="">
+                    <h3>Computer Science & Engineering</h3>
+                    <a class="details-btn">More Details →</a>
+                </div>
+
+                <div class="card">
+                    <img src="/assets/img/ece-nimg.jpg" alt="">
+                    <h3>Electronics & Communication Engineering</h3>
+                    <a class="details-btn">More Details →</a>
+                </div>
+
+                <div class="card">
+                    <img src="/assets/img/eee-nimg.jpg" alt="">
+                    <h3>Electrical & Electronics Engineering</h3>
+                    <a class="details-btn">More Details →</a>
+                </div>
+
+                <!-- Add more items -->
+                <div class="card">
+                    <img src="/assets/img/mech-nimg.jpg" alt="">
+                    <h3>Mechanical Engineering</h3>
+                    <a class="details-btn">More Details →</a>
+                </div>
+
+            </div>
+        </div>
+        <div class="d-flex justify-content-center align-items-center my-3">
+            <div class="border"><button type="button" class="btn btn-warning"><a href=" ">01. B.Tech (Bachelor of Technology)</a></button></div>
+            <div class="border"><button type="button" class="btn btn-warning">02. M.Tech (Masters in Technology)</button></div>
+            <div class="border"><button type="button" class="btn btn-warning">03. PhD (Doctor of Philosophy)</button></div>
+        </div>
+
+    </div>
+    <ul class="nav nav-pills mb-3" id="pills-tab" role="tablist">
+        <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="pills-tab" data-bs-toggle="pill" data-bs-target="#pills-" type="button" role="tab" aria-controls="pills-home" aria-selected="true">01. B.Tech (Bachelor of Technology)</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile" aria-selected="false">02. M.Tech (Masters in Technology)</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#pills-contact" type="button" role="tab" aria-controls="pills-contact" aria-selected="false">03. PhD (Doctor of Philosophy)</button>
+        </li>
+    </ul>
+    <div class="tab-content" id="pills-tabContent">
+        <div class="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab">...</div>
+        <div class="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab">...</div>
+        <div class="tab-pane fade" id="pills-contact" role="tabpanel" aria-labelledby="pills-contact-tab">...</div>
+    </div>
+
+    <script>
+        const track = document.querySelector(".carousel-track");
+        const cards = document.querySelectorAll(".card");
+
+        let index = 0;
+        const visibleCards = 3; // show 3
+        const cardWidth = cards[0].offsetWidth + 20; // width + gap
+
+        function moveCarousel() {
+            index++;
+            if (index > cards.length - visibleCards) {
+                index = 0;
+            }
+
+            track.style.transform = `translateX(-${index * cardWidth}px)`;
+        }
+
+        setInterval(moveCarousel, 2500); // auto slide every 2.5 sec
+    </script>
+    <div class="container">
+
+        <!-- Placement Officer -->
+        <div class="mb-5 d-flex justify-content-center align-items-center">
+            <div class=>
+                <div class="heading-tab">Placement Officer</div>
+                <div class="box mt-3">
+                    <p><strong>Prof B. Kishori</strong></p>
+                    <p>Sri Padmavati Mahila Visvavidyalayam<br> (Women's University), Tirupati (AP)</p>
+                    <p><strong>Office:</strong> 0877–2284554</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Committee Member 1 -->
+            <div class="col-md-6">
+                <div class="heading-tab">Committee Members</div>
+                <div class="box mt-3">
+                    <p><strong>E. Ramesh Babu, M.Tech., (Ph.D)</strong></p>
+                    <p>Assistant Professor, CSE, SoET, SPMVV</p>
+                    <p>Coordinator Placement Cell</p>
+                    <p>School of Engineering and Technology – SPMVV</p>
+                </div>
+            </div>
+
+            <!-- Committee Member 2 -->
+            <div class="col-md-6">
+                <div class="heading-tab">Committee Members</div>
+                <div class="box mt-3">
+                    <p><strong>B. Madhavi, M.Tech., (Ph.D)</strong></p>
+                    <p>Assistant Professor, ECE, SoET, SPMVV</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="container py-5">
+
+        <h2 class="text-center mb-5">Departments</h2>
+
+        <div class="row g-4">
+
+            <!-- CSE -->
+            <div class="col-md-6">
+                <div class="dept-card">
+                    <div class="dept-title">Computer Science and Engineering</div>
+                    <a href="#" class="dept-link"><i class="bi bi-plus-circle"></i> B.Tech</a>
+                    <a href="#" class="dept-link"><i class="bi bi-plus-circle"></i> M.Tech</a>
+                </div>
+            </div>
+
+            <!-- ECE -->
+            <div class="col-md-6">
+                <div class="dept-card">
+                    <div class="dept-title">Electronics and Communication Engineering</div>
+                    <a href="#" class="dept-link"><i class="bi bi-plus-circle"></i> B.Tech</a>
+                    <a href="#" class="dept-link"><i class="bi bi-plus-circle"></i> M.Tech</a>
+                </div>
+            </div>
+
+            <!-- EEE -->
+            <div class="col-md-6">
+                <div class="dept-card">
+                    <div class="dept-title">Electrical and Electronics Engineering</div>
+                    <a href="#" class="dept-link"><i class="bi bi-plus-circle"></i> B.Tech</a>
+                    <a href="#" class="dept-link"><i class="bi bi-plus-circle"></i> M.Tech</a>
+                </div>
+            </div>
+
+            <!-- Mechanical -->
+            <div class="col-md-6">
+                <div class="dept-card">
+                    <div class="dept-title">Mechanical Engineering</div>
+                    <a href="#" class="dept-link"><i class="bi bi-plus-circle"></i> B.Tech</a>
+                    <a href="#" class="dept-link"><i class="bi bi-plus-circle"></i> M.Tech</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bottom Section -->
+        <div class="row g-4 mt-4">
+            <div class="col-md-12">
+                <div class="dept-card">
+                    <div class="dept-title">Attainment of COs, POs and PSOs</div>
+
+                    <a href="#" class="dept-link"><i class="bi bi-plus-circle"></i> Procedure</a>
+                    <a href="#" class="dept-link"><i class="bi bi-plus-circle"></i> Procedure for Blooms Taxonomy Levels attainment</a>
+                    <a href="#" class="dept-link"><i class="bi bi-plus-circle"></i> Template for Blooms Taxonomy Levels attainment</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+
+    <!-- ================================================================
+        DASHBOARD & RESULTS SECTION (Responsive)
+    ================================================================= -->
+    <div class="container py-5">
+
+        <div class="row g-4">
+
+            <!-- Vice Chancellor -->
+            <div class="col-md-3 text-center">
+                <img src="/assets/img/vice uma.jpg" class="img-fluid rounded shadow">
+                <h5 class="mt-2">Prof. V. Uma</h5>
+                <p class="text-muted">Vice Chancellor</p>
+            </div>
+
+            <!-- Dashboard -->
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <div class="card-header bg-primary text-white fw-bold">Dashboard</div>
+                    <div class="card-body auto-scroll">
+                        <ul>
+                            <li>Five day Skill based Workshop (Nov 2025)</li>
+                            <li>GAMANAM Journal</li>
+                            <li>JYANAVI Journal</li>
+                            <li>SPMVV Birds Calendar 2025</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Results -->
+            <div class="col-md-5">
+                <div class="card shadow">
+                    <div class="card-header bg-primary text-white fw-bold">Results</div>
+                    <div class="card-body auto-scroll">
+                        <ul>
+                            <li>M.Tech EEE – Oct 2025</li>
+                            <li>M.Tech CSE – Oct 2025</li>
+                            <li>B.Tech 4th Yr – Aug 2024</li>
+                            <li>Revaluation Results</li>
+                            <!-- Add more as needed -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+
+</html>

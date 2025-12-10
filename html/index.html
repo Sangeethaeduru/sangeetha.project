@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Font awesome-->
+    <script src="https://kit.fontawesome.com/dcbe370077.js" crossorigin="anonymous"></script>
+    <!-- Bootstrap CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <title>SPMVV BACHELOR OF TECHNOLOGY </title>
+    <style>
+        .box {
+            border: 1px solid #ccc;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            border-radius: 4px;
+            height: 300px;
+            /* FIXED HEIGHT */
+            width: 400px;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .box-header {
+            background: #0d6efd;
+            color: white;
+            padding: 10px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        
+        .box-content {
+            padding: 10px;
+            overflow-y: auto;
+            /* SCROLLING ENABLED */
+            flex-grow: 1;
+            /* TAKE REMAINING SPACE */
+        }
+        
+        .box-content ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        
+        .box-content li {
+            margin-bottom: 10px;
+            font-size: 15px;
+            padding-left: 20px;
+            position: relative;
+        }
+        /* Icon-like bullet */
+        
+        .box-content li::before {
+            content: "~";
+            color: #0d6efd;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+        /* AUTO SCROLLING ANIMATION */
+        /* .auto-scroll ul {
+            margin: 0;
+            padding: 0;
+            animation: scrollUp 15s linear infinite;
+        }
+        
+        @keyframes scrollUp {
+            0% {
+                transform: translateY(50%);
+            }
+            100% {
+                transform: translateY(-50%);
+            }
+        } */
+        
+        .auto-scroll {
+            height: 280px;
+            overflow: hidden;
+        }
+        
+        .auto-scroll ul {
+            animation: scrollUp 15s linear infinite;
+        }
+        
+        @keyframes scrollUp {
+            0% {
+                transform: translateY(50%);
+            }
+            100% {
+                transform: translateY(-50%);
+            }
+        }
+        
+        .program-card img {
+            height: 220px;
+            object-fit: cover;
+        }
+        
+        .carousel-container {
+            display: flex;
+            align-items: center;
+            width: 100%;
+            position: relative;
+        }
+        /* .carousel {
+            overflow: hidden;
+            width: 900px;
+        } */
+        
+        .carousel-track {
+            display: flex;
+            transition: transform 0.4s ease-in-out;
+        }
+        
+        .item {
+            min-width: 400px;
+            /* 3 items visible */
+            box-sizing: border-box;
+            padding: 10px;
+            margin: 10px;
+            border: 1px solid black;
+        }
+        
+        .item img {
+            width: 100%;
+            border-radius: 5px;
+        }
+        
+        .nav {
+            cursor: pointer;
+            font-size: 40px;
+            background: none;
+            border: none;
+            user-select: none;
+        }
+        /* .carousel1 {
+            width: 1100px;
+            /* adjust based on screen */
+        /* overflow: hidden;
+        } */
+        
+        .carousel-track1 {
+            display: flex;
+            gap: 20px;
+            /* transition: transform 0.5s ease-in-out; */
+        }
+        
+        .card1 {
+            min-width: 300px;
+            /* 3 items = 350 * 3 = 1050px */
+            background: white;
+            text-align: center;
+            border-radius: 6px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+            padding-bottom: 20px;
+        }
+        
+        .card1 img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            border-radius: 6px 6px 0 0;
+        }
+        
+        .card1 h3 {
+            background: #013a63;
+            color: white;
+            padding: 12px;
+            margin: 0;
+            font-size: 18px;
+        }
+        
+        .details-btn {
+            display: inline-block;
+            margin-top: 15px;
+            font-weight: bold;
+            color: #013a63;
+            cursor: pointer;
+        }
+        /* .carousel-wrapper {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        } */
+    </style>
+</head>
+
+<body>
+
+
+    <div class=" container-fluid   d-flex justify-content-around align-items-center">
+        <img src="/assets/img/clg logo.jpg" class="img-fluid" style="max-height: 300px;">
+
+        <div class="text-center">
+            <h>శ్రీ పద్మావతి మహిళా విశ్వవిద్యాలయం</h>
+            <h2>SCHOOL OF ENGINEERING AND TECHNOLOGY</h2>
+            <h4>SRI PADMAVATHI MAHILA VISVAVIDYALAYAM</h4>
+            <h6>(Women's University)</h6>
+            <h6>Tirupathi, Andhrapradesh-517502 India</h6>
+
+
+
+            <h6>Govt. State Level University, Recognized by UGC (Under the act of 1956)</h6>
+        </div>
+        <img src="/assets/img/logo.jpg" alt="" style="max-height: 130px;">
+
+    </div>
+
+    <section>
+        <div class=" container-fluid header-badge">
+            <h6> Accredited with ' A+ ' Grade by NAAC</h6>
+            <h6>College Code for EAMCET/ECET: SPMUSF; PGECET: SPMUSF1</h6>
+        </div>
+    </section>
+    <section>
+        <div class="container-fluid">
+            <ul class="menu d-flex justify-content-around align-items-center ">
+                <li><a href="/menu1/Amities.html">Amenities</a></li>
+                <li><a href="/menu1/IIT Bombay train sec.html">IIT Bombay Training Center</a></li>
+
+                <li><a href="/menu1/placement&training.html">Placement & Training</a></li>
+                <li><a href="/menu1/peos-pe Attainment.html">PEOs-POs-PSOs & Attainment of COs</a></li>
+                <li><a href="/menu1/skill development.html">Skill Development Center</a></li>
+            </ul>
+        </div>
+    </section>
+
+
+    <div class=" container-fluid stick">
+        <ul class="d-flex justify-content-around pt-3 ">
+            <li><a href="index.html ">Home</a></li>
+            <li class="dropdown ">
+
+                <a href="#">About</a>
+
+                <ul class="dropdown-menu ">
+                    <li><a class="dropdown-item " href="/menu2/about.html ">SEOT</a></li>
+                    <li><a class="dropdown-item " href="/menu3/vision&mission.html ">VISION AND MISSION</a></li>
+                    <li><a class="dropdown-item " href="/menu3/objectives.html ">OBJECTIVES</a></li>
+                    <li><a class="dropdown-item " href="/menu2/director.html ">DIRECTOR</a></li>
+                    <li><a class="dropdown-item " href="/menu2/AICTE.html ">AICTE</a></li>
+                    <li><a class="dropdown-item " href="/menu3/infrastructure.html ">INFRASTRUCTURE</a></li>
+                </ul>
+            </li>
+            <li><a href="/menu2/Admissions.html ">Admissions</a></li>
+            <li><a href="/menu2/Academics.html ">Academics</a></li>
+            <li><a href="/menu2/Departments.html ">Departments</a></li>
+            <li><a href="/menu2/Activities&achieve.html ">Activities & Achievements</a></li>
+            <li class="dropdown ">
+                <a href="Gallery.html ">Gallery</a>
+                <ul class="dropdown-menu ">
+                    <li><a class="dropdown-item " href=" ">CAMPUS</a></li>
+                    <li><a class="dropdown-item " href=" ">EVENTS</a></li>
+                </ul>
+            </li>
+            <li><a href="/menu2/Contact us.html ">Contact Us</a></li>
+            <li><a href=" "><i class="fa-solid fa-magnifying-glass "></i></a></li>
+        </ul>
+    </div>
+
+
+
+    <section>
+        <!-- Carousel -->
+        <div id="carouselExampleFade container-fluid " class="carousel slide carousel-fade " data-bs-ride="carousel ">
+            <div class="carousel-inner ">
+                <div class="carousel-item active ">
+                    <img src="/assets/img/img.jpg " class="d-block w-100 " alt="... ">
+                </div>
+                <div class="carousel-item ">
+                    <img src="/assets/img/img1.jpg " class="d-block w-100 " alt="... ">
+                </div>
+                <div class="carousel-item ">
+                    <img src="/assets/img/img2.jpg " class="d-block w-100 " alt="... ">
+                </div>
+                <div class="carousel-item ">
+                    <img src="/assets/img/img3.jpg " class="d-block w-100 " alt="... ">
+                </div>
+                <div class="carousel-item ">
+                    <img src="/assets/img/img4.jpg " class="d-block w-100 " alt="... ">
+                </div>
+                <div class="carousel-item ">
+                    <img src="/assets/img/img5.jpg " class="d-block w-100 " alt="... ">
+                </div>
+            </div>
+            <button class="carousel-control-prev " type="button " data-bs-target="#carouselExampleFade " data-bs-slide="prev ">
+                      <span class="carousel-control-prev-icon " aria-hidden="true "></span>
+                      <span class="visually-hidden ">Previous</span>
+                </button>
+            <button class="carousel-control-next " type="button " data-bs-target="#carouselExampleFade " data-bs-slide="next ">
+                       <span class="carousel-control-next-icon " aria-hidden="true "></span>
+                       <span class="visually-hidden ">Next</span>
+                </button>
+        </div>
+    </section>
+
+    <!-- ======================================================
+     DASHBOARD + RESULTS
+====================================================== -->
+    <section>
+        <div class="container py-5">
+
+            <div class="row g-4">
+
+                <div class="col-lg-3 text-center">
+                    <img src="/assets/img/vice uma.jpg" class="img-fluid rounded shadow" alt=" " height="250px " width="200px ">
+                    <h5 class="mt-2">Prof. V. Uma</h5>
+                    <p class="text-muted">Vice Chancellor</p>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card shadow">
+                        <div class="card-header bg-primary text-white">Dashboard</div>
+                        <div class="card-body  auto-scroll">
+                            <ul>
+                                <li><a href=" ">Five day Skill based Workshop on Biological Databases and Omics tools (28 Nov - 02 Dec,2025)</a></li>
+                                <li><a href=" ">GAMANAM Journal</a></li>
+                                <li><a href=" ">JYANAVI, Journal of Humanities, Social Sciences & Management</a></li>
+                                <li><a href=" ">SPMVV Birds Calender 2025</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-5">
+                    <div class="card shadow">
+                        <div class="card-header bg-primary text-white">Results</div>
+                        <div class="card-body  auto-scroll">
+                            <ul>
+                                <li> M.Tech- EEE - II Year - II SEM- October 2025 Results</li>
+                                <li>M.Tech-CSE - II Year - II Sem- October 2025 Results</li>
+                                <li>B.Tech IV Year I Sem Advanced Supplementary Results - EEE (August 2024)</li>
+                                <li>B.Tech IV Year I Sem MOOC - EEE (August 2024)</li>
+                                <li>B.Tech IV Year I Sem Advanced Supplementary Results - ME (August 2024)</li>
+                                <li>B. Tech III Year II Semester Results - EEE (July 2024)</li>
+                                <li>B. Tech III Year II Semester Results - MEC (July 2024)</li>
+                                <li>B. Tech I Year II Semester Results - CSE (June 2024)</li>
+                                <li> B.Tech - I Year (II Semester) ECE Results October 2021</li>
+                                <li>B.Tech - I Year (II Semester) EEE Results October 2021</li>
+                                <li>B.Tech - I Year (II Semester) CSE Results October 2021</li>
+                                <li>B.Tech ECE IV Year (II Sem) - Supplementary Results, July 2023</li>
+                                <li>B.Tech - I Year (II Semester) MEC Results October 2021</li>
+                                <li>B.Tech III Year - (II Semester) - I Year (I Semester) (CSE, ECE, EEE & MEC) Revaluation Results</li>
+                                <li>B.Tech First (I) Year II Semester EEE Results - June 2023</li>
+                                <li>B.Tech ME IV Year (I Sem) - Supplementary Results, July 2023</li>
+                                <li>B.Tech CSE IV Year (II Sem) - Supplementary Results, July 2023</li>
+                                <li>B.Tech EEE IV Year (II Sem) - Supplementary Results, July 2023</li>
+                                <li>B.Tech ECE IV Year (II Sem) - Supplementary Results, July 2023</li>
+                                <li>B.Tech First (I) Year II Semester CSE Results - June 2023</li>
+                                <li>B.Tech First (I) Year II Semester ECE Results - June 2023</li>
+                                <li>B.Tech First (I) Year II Semester EEE Results - June 2023</li>
+                                <li> B.Tech - I Year (II Semester) ECE Results October 2021</li>
+                                <li>B.Tech - I Year (II Semester) EEE Results October 2021</li>
+                                <li>B.Tech - I Year (II Semester) CSE Results October 2021</li>
+                                <li>B.Tech ECE IV Year (II Sem) - Supplementary Results, July 2023</li>
+                                <li>B.Tech - I Year (II Semester) MEC Results October 2021</li>
+                                <li>B.Tech III Year - (II Semester) - I Year (I Semester) (CSE, ECE, EEE & MEC) Revaluation Results</li>
+                                <li>B.Tech First (I) Year II Semester EEE Results - June 2023</li>
+                                <li>B.Tech ME IV Year (I Sem) - Supplementary Results, July 2023</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+
+    <section class="section ">
+        <div class="container-fluid d-flex justify-content-between ">
+            <div class=" ">
+                <img src="/assets/img/soet-abt-img.jpg " alt=" " height="510px " width="510px ">
+            </div>
+            <div class="part ">
+                <div class="page-items text-center p-5 ">
+                    <h2>School Of Engineering And Technology (SOET)</h2>
+                    <h4>Sri Padmavati Mahila Visvavidyalayam (Women's University)</h4>
+                    <h6>The School of Engineering & Technology (SOET), SPMVV, Tirupati has been<br>established on Self financed/ Self funding basis with the approval</h6>
+                    <a class="text-decoration-none " href="/menu2/about.html ">read more ></a>
+                </div>
+                <div class="page-item1 ">
+
+                    <div class="m-4 ">
+                        <div class="icon "><i class="fa-solid fa-satellite "></i></div>
+                        <h4>Mission & Vision</h4>
+                        <p>That empowers them to be globally<br>competitive and socially</p>
+                        <a href="/menu3/vision&mission.html ">Read More</a>
+
+                    </div>
+                    <div class="m-4 ">
+                        <div class="icon "> <i class="fa-solid fa-computer "></i></div>
+                        <h4>Objectives</h4>
+                        <p>Competitive environment for<br>students through curricular</p>
+                        <a href="/menu3/objectives.html ">Read More</a>
+
+                    </div>
+                    <div class="m-4 ">
+                        <div class="icon "><i class="fa-solid fa-house-flag "></i></div>
+                        <h4>Infrastructure</h4>
+                        <p>SOET is located in a spacious &<br>peaceful surroundings</p>
+                        <a href="/menu3/infrastructure.html ">Read More</a>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section>
+        <div class=" body-img py-3 ">
+            <div class="text-center py-4 ">
+                <h3>Programs Offered</h3>
+            </div>
+            <div class="pills d-flex justify-content-center align-items-center my-3 ">
+                <ul class="nav nav-pills mb-3" id="pills-tab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="pills-tab" data-bs-toggle="pill" data-bs-target="#pills-" type="button" role="tab" aria-controls="pills-home" aria-selected="true">01. B.Tech (Bachelor of Technology)</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile" aria-selected="false">02. M.Tech (Masters in Technology)</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#pills-contact" type="button" role="tab" aria-controls="pills-contact" aria-selected="false">03. PhD (Doctor of Philosophy)</button>
+                    </li>
+                </ul>
+                <div class="tab-content" id="pills-tabContent">
+                    <div class="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab"></div>
+                    <div class="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab"></div>
+                    <div class="tab-pane fade" id="pills-contact" role="tabpanel" aria-labelledby="pills-contact-tab"></div>
+                </div>
+            </div>
+            <div class="carousel-container container-fluid py-5 " id="pills-tab ">
+
+                <div class="carousel-container ">
+                    <div class="carousel-track1 ">
+
+                        <div class="card1 ">
+                            <img src="/assets/img/cse-nimg.jpg " alt=" ">
+                            <h3>Computer Science & Engineering</h3>
+                            <a class="details-btn ">More Details →</a>
+                        </div>
+
+                        <div class="card1 ">
+                            <img src="/assets/img/ece-nimg.jpg " alt=" ">
+                            <h3>Electronics & Communication Engineering</h3>
+                            <a class="details-btn ">More Details →</a>
+                        </div>
+
+                        <div class="card1 ">
+                            <img src="/assets/img/eee-nimg.jpg " alt=" ">
+                            <h3>Electrical & Electronics Engineering</h3>
+                            <a class="details-btn ">More Details →</a>
+                        </div>
+
+                        <!-- Add more items -->
+                        <div class="card1 ">
+                            <img src="/assets/img/mech-nimg.jpg " alt=" ">
+                            <h3>Mechanical Engineering</h3>
+                            <a class="details-btn ">More Details →</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <section>
+        <div class="container-fluid bottom-section ">
+            <div class=" part-section text-center text-white ">
+                <h2>Admissions</h2>
+            </div>
+            <div class="card-container ">
+                <div class="card ">
+                    <h6>Documents Required</h6>
+                    <p><a href="/menu4/Cutoffs_2022-23.pdf ">UG & PG</a></p>
+                </div>
+
+                <div class="card ">
+                    <h6>Fee Structure</h6>
+                    <p><a href="/menu4/UG_B.Tech_Admitted_2021-2022.pdf">UG</a></p>
+                    <p><a href="/menu4/PG_M.Tech_Admitted_2021-2022.pdf">PG</a></p>
+                </div>
+
+                <div class="card ">
+                    <h6>Students Admitted: 2021-22</h6>
+                    <p><a href="/menu4/UG-B.Tech_Fees_Structure_2022-2023.pdf">UG</a></p>
+                    <p><a href="/menu4/PG_M.Tech_Fees_Structure_2022-2023.pdf">PG</a></p>
+                </div>
+
+                <div class="card ">
+                    <h6>Cut-Offs</h6>
+                    <p><a href="/menu4/Cutoffs_2021-22.pdf">2021-2022</a></p>
+                    <p><a href="/menu4/Cutoffs_2022-23.pdf">2022-2023</a></p>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+    <section class="section container-fluid ">
+        <div class=" part-body text-center text-light  ">
+            <img src="/assets/img/campus.jpg " alt=" " height="500px " width="100%">
+
+            <div class="part-head ">
+                <div class=" part-text ">
+                    <h2>College Code for EAMCET/ECET: SPMUSF; PGECET: SPMUSF1</h2>
+                    <h4>*SOET is offering B.Tech with BTH program in Computer Science and Engineering, Electronics and Communication Engineering, and Mechanical Engineering.</h4>
+                    <button type=" button " class="btn btn-danger "> <h6><a href=" ">For Admission Contacts</a></h6></button>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <section>
+        <div class="container-fluid ">
+            <div class=" mt-5 text-center ">
+                <h3>Activities & Achievements</h3>
+            </div>
+            <div class="carousel-container ">
+                <button class="nav prev ">‹</button>
+
+                <div class="carousel-container my-4 py-5 ">
+                    <div class="carousel-track ">
+                        <div class="item "><img src="/assets/img/nss-school-img (1).jpg ">
+                            <h5>NSS SCHOOL ACTIVITIES</h5>
+                        </div>
+                        <div class="item "><img src="/assets/img/ek.jpg ">
+                            <h5>EK BHARATH SHRESHTA BHARATH</h5>
+                        </div>
+                        <div class="item "><img src="/assets/img/spt-gm.jpg ">
+                            <h5>SPORTS AND GAMES</h5>
+                        </div>
+                        <div class="item "><img src="/assets/img/techni.jpg ">
+                            <h5>TECHNICAL EVENTS</h5>
+                        </div>
+                        <div class="item "><img src="/assets/img/non-tech1.jpg ">
+                            <h5>NON TECHNICAL EVENTS</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="nav next ">›</button>
+            </div>
+        </div>
+    </section>
+    <section>
+        <footer style="background-color: #003366; color: white; padding: 40px; ">
+
+            <div class="container-fluid " style="display: flex; justify-content: space-between; flex-wrap: wrap; max-width: 1200px; margin: auto; ">
+                <div style="flex: 1; min-width: 200px; margin: 10px; ">
+
+                    <h4>About SEOT</h4>
+                    ---------
+                    <p>ABOUT SOET The School of Engineering & Technology (SOET) is committed to raise the intellectuals to tune the young women students in understanding.</p>
+                    <a class="text-decoration-none " href="/menu2/about.html ">read more ></a>
+                    <h3>Connect with us
+                    </h3>---------
+                    <div class=" ">
+                        <i class="fa-brands fa-facebook-f p-2 "></i>
+                        <i class="fa-brands fa-twitter p-2 "></i><i class="fa-brands fa-square-youtube p-2 "></i>
+                        <i class="fa-brands fa-instagram p-2 "></i></div>
+
+                </div>
+                <div class=" px-3 ">
+                    <h4>IMPORTANT LINKS</h4>
+                    ---------
+                    <ul class="list-unstyled ">
+                        <li class="pt-2 ">University ACT, Recognition</li>
+                        <li class="pt-2 ">Library</li>
+                        <li class="pt-2 ">INITIATIVES</li>
+                        <li class="pt-2 ">Anti Ragging</li>
+                        <li class="pt-2 ">Handbook on Sexual Harassment</li>
+                        <li class="pt-2 ">Drugs Policy</li>
+                        <li class="pt-2 ">Grievances Redressal Cell</li>
+                        <li class="pt-2 ">Manual under RTI 2015-16</li>
+                        <li class="pt-2 ">Health Centre</li>
+                        <li class="pt-2 ">NSS Cell</li>
+                        <li class="pt-2 ">Alumni</li>
+                        <li class="pt-2 ">Feedback</li>
+                        <li class="pt-2 ">Privacy Policy</li>
+                        <li class="pt-2 ">Online Payment Terms & Conditions</li>
+                        <li class="pt-2 ">Eagle Club</li>
+                        <li class="pt-2 ">CCAS</li>
+                        <li class="pt-2 ">Annual Accounts</li>
+                    </ul>
+
+                </div>
+                <div class="px-3 ">
+                    <h4>Quick Links</h4>
+                    ---------
+                    <ul class="list-unstyled ">
+                        <li class="pt-2 ">Academic Calendar</li>
+                        <li class="pt-2 ">School of Sciences</li>
+                        <li class="pt-2 ">School of Social Sciences</li>
+                        <li class="pt-2 ">School of Nursing</li>
+                        <li class="pt-2 ">Institute of Pharmaceutical Technology</li>
+                        <li class="pt-2 ">School of Engineering & Technology</li>
+                        <li class="pt-2 ">Journals</li>
+                        <li class="pt-2 ">NEWSLetters</li>
+                        <li class="pt-2 ">Webmail</li>
+                        <li class="pt-2 ">SPMVV LMS</li>
+                        <li class="pt-2 ">Outcome Based Education (OBE)</li>
+                        <li class="pt-2 ">Life Skills</li>
+                        <li class="pt-2 ">Faculty Awards</li>
+                        <li class="pt-2 ">Automation</li>
+                    </ul>
+
+                </div>
+                <div class="contact-box ">
+                    <h4>Contact Details</h4>
+                    --------
+                    <div class="d-inline justify-content-center align-items-center ">
+                        <i class="fa-solid fa-location-dot "></i>
+                        <p>Padmavati Nagar, Tirupati,<br>Tirupati District.<br>Andhra Pradesh-517502.</p>
+                    </div>
+
+                    <div class="d-inline justify-content-center align-items-center ">
+                        <i class="fa-solid fa-mobile "></i>
+                        <p>+0877 - 2284588<br>registrar@spmvv.ac.in Search for: search...</p>
+                    </div>
+                    <div class=" ">
+                        <input type="text " placeholder="search... ">
+                        <button><i class="fa-solid fa-magnifying-glass "></i></button>
+                    </div>
+                    <div class="my-5 ">
+                        <img src="/assets/img/cert_logos.jpg " alt=" " height="100px " max-width="100px ">
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="container-fluid " style="text-align: center; margin-top: 40px; font-size: 14px; border-top: 1px solid #004080; padding-top: 10px; ">
+                Copyright © 2025 SPMVV, All Rights Reserved.
+            </div>
+
+        </footer>
+    </section>
+
+
+
+
+    <script>
+        const track = document.querySelector('.carousel-track');
+        const items = document.querySelectorAll('.item');
+        const prev = document.querySelector('.prev');
+        const next = document.querySelector('.next');
+        // const windowEl = carousel.querySelector('.carousel-window');
+        const windowEl = document.querySelector('.carousel-track');
+        const cards = document.querySelectorAll(".cards ");
+
+
+        const itemWidth = items[0].offsetWidth;
+        let index = 0;
+
+        // Move Slide
+        function moveSlide(step) {
+            index += step;
+
+            if (index < 0) index = items.length - 3;
+            if (index > items.length - 3) index = 0;
+
+            track.style.transform = `translateX(-${index * itemWidth}px)`;
+        }
+
+        // Buttons
+        prev.onclick = () => moveSlide(-1);
+        next.onclick = () => moveSlide(1);
+
+        // Auto-slide every 2 seconds
+        setInterval(() => {
+            moveSlide(1);
+        }, 2000);
+    </script>
+</body>
+
+</html>
